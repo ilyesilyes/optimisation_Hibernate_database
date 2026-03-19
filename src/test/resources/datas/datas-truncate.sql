@@ -1,0 +1,1 @@
+truncate table geo_place,geo_class,geo_code;
